@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My shop</title>
+  <link rel="stylesheet" href="mystyles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="#" class="brand">foly flower</a>
+      
+
+    <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#custom">Custom</a>
+        <a href="#contact">Contact</a>
+    </div>
+      <div class="cart" aria-label="cart" >🛒</div>
+    </nav>
+  </header>
+
+ 
+  <section class="hero">
+  <div class="hero-inner">
+   <a href="https://share.google/images/AtMWZQjdCqZ8SkQVM" 
+   class="hero-link" 
+   target="_blank"></a>
+    <h1>Foly flower</h1>
+    <p>we pay attention to every detail. Adjust the design, colour scheme and type of flowers according to the budget and needs of customers Come and create flowers
+      Come and create flowers In your way in every moment with us</p>
+  </div>
+</section>
+
+  <main>
+    <section id="products">
+      <h2>my products</h2>
+      <p class="sub">choose any you want</p>
+
+      <div class="grid" id="productGrid">
+         <article class="rose">
+          <img class="thumb" src="resources/flower5.jpg" alt="bouquet of rose">
+          <div class="card-body">
+            <div class="title">Bouquet of rose</div>
+            <div class="badge">big size </div>
+            <div class="price">490฿</div>
+            <a class="btn" href="https://pin.it/6iIMFPiEh" target="_blank">Add to cart</a>
+  
+          </div>
+        </article>
+
+        <article class="flower">
+          <img class="thumb" src="resources/flower7.jpg" alt="flowers things">
+          <div class="card-body">
+            <div class="title">flowers things</div>
+            <div class="badge">small size • can choose a flower</div>
+            <div class="price">30฿</div>
+            <a class="btn" href="https://pin.it/6iIMFPiEh" target="_blank">Add to cart</a>
+          </div>
+        </article>
+
+        <article class="vase">
+          <img class="thumb" src="resources/flower1.jpg" alt="flower vase" >
+          <div class="content">
+          <div class="card-body">
+            <div class="title">Flower vase</div>
+            <div class="badge">The price includes a vase</div>
+            <div class="price">990฿</div>
+            <a class="btn" href="https://pin.it/5n9dMZKn8" target="_blank">Add to cart</a>
+          
+          </div>
+          </div>
+        </article>
+
+        <article class="Bouquet">
+          <img class="thumb" src="resources/flower8.jpg" alt="lillies">
+          <div class="card-body">
+            <div class="title">Lillies</div>
+            <div class="badge">big size • random a flowers</div>
+            <div class="price">690฿</div>
+            <a class="btn" href="https://www.facebook.com/groups/2152292315010130/permalink/3966331890272821/?" target="_blank">Add to cart</a>
+          </div>
+        </article>
+
+        <article class="Hydrangea">
+          <img class="thumb" src="resources/flower9.jpg" alt="hydrangea macrophylla">
+          <div class="card-body">
+            <div class="title">Hydrangea macrophylla</div>
+            <div class="badge">A large bouquet</div>
+            <div class="price">690฿</div>
+            <a class="btn" href="https://pin.it/4F5pyssuL" target="_blank">Add to cart</a>
+          </div>
+          </article>
+
+        <article class="Daisy">
+          <img class="thumb" src="resources/flower10.jpg" alt="bouquet of Daisy">
+          <div class="card-body">
+            <div class="title">Bouquet of Daisy</div>
+            <div class="badge">big size</div>
+            <div class="price">590฿</div>
+            <a class="btn" href="https://pin.it/5vZIVZGv9" target="_blank">Add to cart</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="custom">
+    <h2>request for custom</h2>
+    <p class="sub">tell me your budget / tone / the flower you want</p>
+
+    <form id="custom-form">
+      <div class="row two">
+        <div class="form-group">
+          <label for="budget">budget ( baht )</label>
+          <textarea id="budget" name="budget"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="tone">tone</label>
+          <textarea id="tone" name="tone"></textarea>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="moreinfo">more info</label>
+        <textarea id="moreinfo" name="moreinfo"></textarea>
+      </div>
+
+      <a class="send" href="#" target="_blank">Send</a>
+      <div class="muted" id="contactMsg" aria-live="polite"></div>
+    </form>
+  </section>
+
+  
+  <section id="contact">
+    <h2>contact me!</h2>
+    <p class="sub">open daily 10:00–19:00 • Free shipping around Thammasat University</p>
+
+    <form id="contact-form">
+      <div class="row two">
+        <div class="form-group">
+          <label for="name">name</label>
+          <input id="name" name="name" type="text" placeholder="sim jaeyun">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="0xx-xxx-xxxx">
+        </div>
+         </div>
+
+        <div class="form-group">
+          <label for="LINE">ID LINE</label>
+          <input id="LINE" name="LINE" type="text" placeholder="flowery">
+      </div>
+
+      <div class="form-group">
+        <label for="message">more info</label>
+        <textarea id="message" name="message"></textarea>
+      </div>
+
+      <a class="send" href="#">Send</a>
+      <div class="muted" id="contactMsg" aria-live="polite"></div>
+    </form>
+  </section>
+<h2> review from my customer ! </h2>
+<video controls width="480" poster="poster.jpg">
+    <source src="resources/review.mp4" type="video/mp4">
+    Your browser does not support the video element.
+    <a href="resource/review.mp4">Download video</a>
+  </video>
+  </main>
+
+  <footer>
+  <div class="footer-inner">
+    <div>© <span id="year"></span> 
+      <a href="#" class="video">foly flower</a>
+    </div>
+    <p>About of the foly flower, usually I like flowers but according to various flower shops there will be very high prices. So I want to open a cheap flower shop. It is not difficult for school-age children to access. And the flowers are of good quality and beautiful</p>
+    <div class="muted"></div>
+  </div>
+</footer>
+
+  
+</body>
+</html>
